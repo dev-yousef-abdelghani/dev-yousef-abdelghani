@@ -20,7 +20,7 @@ I'm a software developer from Egypt interested in building practical, polished d
 
 <div align="center">
   <img src="https://img.shields.io/github/followers/dev-yousef-abdelghani?style=for-the-badge&logo=github&label=Followers&color=6D28D9&labelColor=2A125C" alt="Followers" />
-  <img src="https://img.shields.io/github/public-repos/dev-yousef-abdelghani?style=for-the-badge&logo=github&label=Public%20Repos&color=6D28D9&labelColor=2A125C" alt="Public repositories" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fdev-yousef-abdelghani&query=%24.public_repos&style=for-the-badge&logo=github&label=Public%20Repos&color=6D28D9&labelColor=2A125C" alt="Public repositories" />
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3Ddev-yousef-abdelghani%26type%3Djson&query=%24.totalContributions&style=for-the-badge&logo=github&label=Contributions&color=6D28D9&labelColor=2A125C" alt="Total contributions" />
   <img src="https://komarev.com/ghpvc/?username=dev-yousef-abdelghani&style=for-the-badge&color=6D28D9&label=Profile%20Views" alt="Profile views" />
 </div>
